@@ -5,6 +5,8 @@ public class UnrealBlueprintFormatter : ModuleRules
 	public UnrealBlueprintFormatter(ReadOnlyTargetRules Target) : base(Target)
 	{
 		PCHUsage = ModuleRules.PCHUsageMode.UseExplicitOrSharedPCHs;
+		// Ensure every .cpp in this module is compiled (unity can omit new files in some setups).
+		bUseUnity = false;
 
 		PublicDependencyModuleNames.AddRange(
 			new string[]
