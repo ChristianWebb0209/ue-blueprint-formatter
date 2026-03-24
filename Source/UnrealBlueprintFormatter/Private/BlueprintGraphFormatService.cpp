@@ -7,13 +7,7 @@ namespace UnrealBlueprintFormatServicePriv
 {
 	static void LayoutNodesHorizontal(TArray<UEdGraphNode*>& Nodes, FUnrealBlueprintGraphFormatResult& OutResult)
 	{
-		Nodes.Sort([](UEdGraphNode* A, UEdGraphNode* B) {
-			if (!A || !B)
-			{
-				return A < B;
-			}
-			return A->NodeGuid < B->NodeGuid;
-		});
+		Nodes.Sort([](const UEdGraphNode& A, const UEdGraphNode& B) { return A.NodeGuid < B.NodeGuid; });
 		int32 X = 0;
 		const int32 DX = 400;
 		for (UEdGraphNode* N : Nodes)
