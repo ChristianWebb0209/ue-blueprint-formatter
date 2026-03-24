@@ -27,11 +27,11 @@ struct UNREALBLUEPRINTFORMATTER_API FUnrealBlueprintGraphFormatResult
 struct UNREALBLUEPRINTFORMATTER_API FUnrealBlueprintGraphFormatService
 {
 	/** Layout only the materialized IR nodes (typically after apply); respects hints when not all-zero. */
-	static UNREALBLUEPRINTFORMATTER_API FUnrealBlueprintGraphFormatResult LayoutAfterAiIrApply(
+	static FUnrealBlueprintGraphFormatResult LayoutAfterAiIrApply(
 		UEdGraph* Graph,
 		const TArray<UEdGraphNode*>& MaterializedNodes,
 		const TArray<FUnrealBlueprintIrNodeLayoutHint>& Hints);
 
 	/** Layout every node in the graph. */
-	static UNREALBLUEPRINTFORMATTER_API void LayoutEntireGraph(UEdGraph* Graph);
+	static void LayoutEntireGraph(UEdGraph* Graph);
 };
