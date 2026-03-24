@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1.0",
+	"FriendlyName": "Unreal Blueprint Formatter",
+	"Description": "Blueprint graph auto-layout for editor workflows and Unreal AI Editor IR apply.",
+	"Category": "Editor",
+	"CreatedBy": "Christian Webb",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "UnrealBlueprintFormatter",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	]
+}
