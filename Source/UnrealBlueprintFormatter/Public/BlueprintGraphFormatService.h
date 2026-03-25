@@ -34,4 +34,7 @@ struct UNREALBLUEPRINTFORMATTER_API FUnrealBlueprintGraphFormatService
 
 	/** Layout every node in the graph. */
 	static void LayoutEntireGraph(UEdGraph* Graph);
+
+	/** Layout only the provided nodes in the graph. */
+	static void LayoutSelectedNodes(UEdGraph* Graph, const TArray<UEdGraphNode*>& SelectedNodes);
 };
