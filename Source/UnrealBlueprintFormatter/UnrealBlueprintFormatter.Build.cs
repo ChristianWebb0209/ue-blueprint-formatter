@@ -20,6 +20,10 @@ public class UnrealBlueprintFormatter : ModuleRules
 			new string[]
 			{
 				"BlueprintGraph",
+				"GraphEditor",
+				"Kismet",
+				"KismetWidgets",
+				"ToolMenus",
 				"UnrealEd",
 				"Slate",
 				"SlateCore",
